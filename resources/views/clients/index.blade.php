@@ -8,9 +8,6 @@
         <a href="{{ route('clients.create') }}" style="height: 38px;" class="btn btn-success">Add Client</a>
     </div>
 
-    @if (session('success'))
-        <div class="alert alert-success">{{ session('success') }}</div>
-    @endif
 
     <table class="table table-striped table-hover glass-card">
         <thead class="table-dark">
